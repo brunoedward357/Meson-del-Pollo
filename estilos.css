@@ -1,6 +1,5 @@
 body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 
-/* Naranja y carbón. Un solo tema. */
 :root{--oscuro:#22201f;--quemado:#b84a00;--naranja:#ff9416;--fondo:#fbf6f0;--carbon:#141211;--blanco:#fff;
 --titulo:'Alfa Slab One',Georgia,serif;--script:'Yellowtail',cursive;--texto:'Nunito Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
