@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi pedido | El Mesón del Pollo</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Nunito+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header><div class="w"><a class="marca" href="index.html">El Mesón del Pollo</a>
+<nav><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="pedido.html" aria-current="page">Mi pedido <span id="cuenta"></span></a><a href="lugar.html">El lugar</a><a href="contacto.html">Contacto</a></nav></div></header>
+<main>
+<div class="titulo-pag"><div class="w"><p class="script">Arma tu antojo</p><h1>Mi pedido</h1><p>Revisa tu selección, cópiala y enséñala al pedir. Esta página no envía el pedido.</p></div></div>
+<section class="w"><div class="caja"><h2>Tu selección</h2><ul id="lista"></ul><p class="total" id="total" aria-live="polite"></p>
+<button class="btn" id="copiar" type="button">Copiar pedido</button> <span id="aviso" role="status"></span></div><a class="btn" href="menu.html">Agregar más del menú</a></section>
+</main>
+<footer><div class="w"><h3>El Mesón del Pollo</h3><p>Gral. Anaya 23, Centro, Hidalgo · Tel. 738 145 6059</p><p class="script" style="color:var(--naranja)">¡Buen provecho!</p></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
